@@ -1,7 +1,7 @@
  # GENERALES
 Desarrollar una herramienta didáctica para la asignatura de inglés donde se pueda adquirir conocimientos básicos sobre los tiempos gramaticales. Así el estudiante podrá ampliar la competencia comunicativa.  Tiene como objetivo enseñar, evaluar y reforzar.
 # ESPECÍFICOS
-2.2.1 Definir los requerimientos del cliente, para dar cuenta de la solución del problema.
+2.2.1 Definir los requerimientos del cliente, para dar cuenta de la solución del problema.<br>
 2.2.2 Analizar detalladamente la necesidad del cliente para encontrar la solución a los requisitos. 
 2.2.3 Diseñar prototipos sucios donde damos a conocer las interfaces de la herramienta didáctica.
 2.2.4 Codificar la aplicación didáctica a través de un lenguaje de programación. 
