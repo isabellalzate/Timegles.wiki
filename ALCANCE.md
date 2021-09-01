@@ -1,3 +1,5 @@
 La herramienta didáctica consta de tres niveles, un registro y una pantalla de carga, el inicio donde están los botones de jugar, créditos e instrucciones. El primer nivel consiste en un arrastra y pega, donde el usuario encontrará tres oraciones que estarán en los tiempos simples; el usuario deberá identificar en qué tiempo está cada oración y asociar cada bloque correspondiente. En el nivel dos el usuario deberá seleccionar la ruleta para que esta gire y pare en uno de los tiempos gramaticales, luego una oración aparecerá y el usuario tendrá que identificar si es correcta o incorrecta. El tercer nivel será evaluativo y consta de un tablero tipo bingo con los auxiliares de los tiempos gramaticales, al lado del tablero se encuentra una lista que indicará cuál será el auxiliar del tiempo a señalar. Y al terminar los niveles se abre un reconocimiento al usuario por cumplir con los objetivos de nuestra herramienta.
 # PROTOTIPOS SUCIOS
+![](https://user-images.githubusercontent.com/89596149/131646087-b88ae09f-2741-4829-aa88-de503e01b51d.png)<br>
+
 
